@@ -1,0 +1,13 @@
+row,col,before,after,after_minus_target
+city,thấp (<5%),354,234,204
+city,vừa (5–25%),45,45,15
+city,cao (≥25%),0,0,-30
+residential,thấp (<5%),39,28,-2
+residential,vừa (5–25%),47,41,11
+residential,cao (≥25%),0,0,-30
+road,thấp (<5%),0,0,-30
+road,vừa (5–25%),1,1,-29
+road,cao (≥25%),77,39,9
+campus,thấp (<5%),184,58,28
+campus,vừa (5–25%),2,1,-29
+campus,cao (≥25%),0,0,-30

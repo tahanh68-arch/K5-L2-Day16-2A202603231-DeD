@@ -1,0 +1,10 @@
+{
+  "n_images": 749,
+  "n_scenes": 8,
+  "n_after_dedup": 447,
+  "reviewed_pairs": 120,
+  "grouped_reviewed": 10,
+  "false_merges_reviewed": 2,
+  "shared_dev_test_images": 10,
+  "gap_scenes": 16
+}

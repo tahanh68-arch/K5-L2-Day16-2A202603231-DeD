@@ -1,0 +1,28 @@
+TEST held-out: 60 cặp ngẫu nhiên, 22 dup -> tỷ lệ trùng 36.7% (Wilson 95% (0.256, 0.493))
+  so với ước lượng phân tầng từ dev: 8452/18786 = 45.0%
+   {'method': 'md5 (hash tệp)', 'threshold_from_dev': None, 'n': 60, 'n_dup': 22, 'tp': 0, 'fp': 0, 'fn': 22, 'precision': '-', 'precision_ci95': ('-', '-'), 'recall': 0.0, 'recall_ci95': (0.0, 0.0), 'recall_minus_md5_pp': 0.0}
+   {'method': 'pHash Hamming', 'threshold_from_dev': 0, 'n': 60, 'n_dup': 22, 'tp': 4, 'fp': 2, 'fn': 18, 'precision': 0.67, 'precision_ci95': (0.25, 1.0), 'recall': 0.18, 'recall_ci95': (0.04, 0.36), 'recall_minus_md5_pp': 18.0}
+   {'method': 'dHash Hamming', 'threshold_from_dev': 0, 'n': 60, 'n_dup': 22, 'tp': 1, 'fp': 1, 'fn': 21, 'precision': 0.5, 'precision_ci95': (0.0, 1.0), 'recall': 0.05, 'recall_ci95': (0.0, 0.16), 'recall_minus_md5_pp': 5.0}
+   {'method': 'Embedding YOLO cos', 'threshold_from_dev': 0.9989, 'n': 60, 'n_dup': 22, 'tp': 5, 'fp': 1, 'fn': 17, 'precision': 0.83, 'precision_ci95': (0.5, 1.0), 'recall': 0.23, 'recall_ci95': (0.06, 0.42), 'recall_minus_md5_pp': 23.0}
+   {'method': 'Embedding ResNet18 cos', 'threshold_from_dev': 0.9713, 'n': 60, 'n_dup': 22, 'tp': 11, 'fp': 9, 'fn': 11, 'precision': 0.55, 'precision_ci95': (0.33, 0.76), 'recall': 0.5, 'recall_ci95': (0.29, 0.71), 'recall_minus_md5_pp': 50.0}
+   {'method': 'ResNet18 cos >= 0.99 (auto-merge)', 'threshold_from_dev': 0.99, 'n': 60, 'n_dup': 22, 'tp': 4, 'fp': 5, 'fn': 18, 'precision': 0.44, 'precision_ci95': (0.12, 0.8), 'recall': 0.18, 'recall_ci95': (0.05, 0.36), 'recall_minus_md5_pp': 18.0}
+
+Proxy tốc độ OXTS: 741 cặp liên tiếp, 401 cặp xe đứng yên (<0.3 m/s)
+   {'method': 'pHash<=0', 'n_pairs': 741, 'n_stationary': 401, 'n_pred': 302, 'tp': 264, 'fp': 38, 'fn': 137, 'share_pred_stationary': 0.874, 'recall_stationary': 0.658}
+   {'method': 'ResNet18>=0.9713', 'n_pairs': 741, 'n_stationary': 401, 'n_pred': 691, 'tp': 369, 'fp': 322, 'fn': 32, 'share_pred_stationary': 0.534, 'recall_stationary': 0.92}
+   {'method': 'ResNet18>=0.99', 'n_pairs': 741, 'n_stationary': 401, 'n_pred': 315, 'tp': 268, 'fp': 47, 'fn': 133, 'share_pred_stationary': 0.851, 'recall_stationary': 0.668}
+
+Quota/gap (scene_id = phiên thu):
+   {'weather': 'sunny', 'time': 'day', 'target_scenes': 2, 'n_scenes': 8, 'gap_scenes': 0, 'n_images': 749, 'n_images_after_dedup': 447}
+   {'weather': 'sunny', 'time': 'dusk_dawn', 'target_scenes': 2, 'n_scenes': 0, 'gap_scenes': 2, 'n_images': 0, 'n_images_after_dedup': 0}
+   {'weather': 'sunny', 'time': 'night', 'target_scenes': 2, 'n_scenes': 0, 'gap_scenes': 2, 'n_images': 0, 'n_images_after_dedup': 0}
+   {'weather': 'cloudy', 'time': 'day', 'target_scenes': 2, 'n_scenes': 0, 'gap_scenes': 2, 'n_images': 0, 'n_images_after_dedup': 0}
+   {'weather': 'cloudy', 'time': 'dusk_dawn', 'target_scenes': 1, 'n_scenes': 0, 'gap_scenes': 1, 'n_images': 0, 'n_images_after_dedup': 0}
+   {'weather': 'cloudy', 'time': 'night', 'target_scenes': 1, 'n_scenes': 0, 'gap_scenes': 1, 'n_images': 0, 'n_images_after_dedup': 0}
+   {'weather': 'rain', 'time': 'day', 'target_scenes': 2, 'n_scenes': 0, 'gap_scenes': 2, 'n_images': 0, 'n_images_after_dedup': 0}
+   {'weather': 'rain', 'time': 'dusk_dawn', 'target_scenes': 1, 'n_scenes': 0, 'gap_scenes': 1, 'n_images': 0, 'n_images_after_dedup': 0}
+   {'weather': 'rain', 'time': 'night', 'target_scenes': 2, 'n_scenes': 0, 'gap_scenes': 2, 'n_images': 0, 'n_images_after_dedup': 0}
+   {'weather': 'fog', 'time': 'day', 'target_scenes': 1, 'n_scenes': 0, 'gap_scenes': 1, 'n_images': 0, 'n_images_after_dedup': 0}
+   {'weather': 'fog', 'time': 'dusk_dawn', 'target_scenes': 1, 'n_scenes': 0, 'gap_scenes': 1, 'n_images': 0, 'n_images_after_dedup': 0}
+   {'weather': 'fog', 'time': 'night', 'target_scenes': 1, 'n_scenes': 0, 'gap_scenes': 1, 'n_images': 0, 'n_images_after_dedup': 0}
+  tổng gap: 16 phiên

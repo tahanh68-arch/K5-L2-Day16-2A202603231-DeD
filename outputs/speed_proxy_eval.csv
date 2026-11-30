@@ -1,0 +1,4 @@
+method,n_pairs,n_stationary,n_pred,tp,fp,fn,share_pred_stationary,recall_stationary
+pHash<=0,741,401,302,264,38,137,0.874,0.658
+ResNet18>=0.9713,741,401,691,369,322,32,0.534,0.92
+ResNet18>=0.99,741,401,315,268,47,133,0.851,0.668

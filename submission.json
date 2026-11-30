@@ -1,0 +1,26 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "NHOM-2A202603231-DeD",
+  "track": "D",
+  "status": "completed",
+  "protocol": {
+    "pool": "KITTI-raw-8-drives-image02-749",
+    "evaluation_unit": "scene",
+    "baseline": {
+      "name": "Count images before grouping",
+      "seed": null
+    },
+    "proposed": {
+      "name": "Count verified drive IDs per coverage cell; report pHash representative images separately",
+      "seed": null
+    },
+    "split_rule": "Dev/test exclude identical pairs; share 10 images and 7 drives. Pair-level validation within the same pool, not independent-drive evaluation.",
+    "verification_rule": "Five members jointly checked and consolidated 120 pair labels. grouped comes from equal final cluster IDs; near_duplicate comes from consolidated dup/diff labels.",
+    "scene_basis": "verified",
+    "coverage_axes": [
+      "weather",
+      "period"
+    ],
+    "grouping_rule": "Within each drive/camera compare each new frame to the first frame in current cluster; pHash Hamming <= 0, selected on dev. scene_id is the source drive, not the dedup cluster."
+  }
+}

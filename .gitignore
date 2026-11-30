@@ -1,0 +1,11 @@
+# Dữ liệu gốc KITTI không phân phối lại (điều khoản phi thương mại) — tải bằng src/00_download_kitti.py
+data_kitti_raw/
+*.zip
+# Trọng số mô hình (AGPL-3.0, 43 MB) — Ultralytics tự tải
+models/
+*.pt
+# Embedding trung gian (tái tạo được bằng run_all.ps1)
+outputs/*.npy
+__pycache__/
+.venv/
+outputs/cvat_review/

@@ -1,0 +1,16 @@
+download 2011_09_26_drive_0001
+  ok 2011_09_26_drive_0001 108 frames
+download 2011_09_26_drive_0002
+  ok 2011_09_26_drive_0002 77 frames
+download 2011_09_26_drive_0017
+  ok 2011_09_26_drive_0017 114 frames
+download 2011_09_26_drive_0048
+  ok 2011_09_26_drive_0048 22 frames
+download 2011_09_26_drive_0060
+  ok 2011_09_26_drive_0060 78 frames
+download 2011_09_26_drive_0020
+  ok 2011_09_26_drive_0020 86 frames
+download 2011_09_26_drive_0052
+  ok 2011_09_26_drive_0052 78 frames
+download 2011_09_28_drive_0016
+  ok 2011_09_28_drive_0016 186 frames

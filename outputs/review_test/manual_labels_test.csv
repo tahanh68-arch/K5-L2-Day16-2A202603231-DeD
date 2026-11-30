@@ -1,0 +1,61 @@
+review_id,label,borderline,note,reviewed_by
+T00,diff,0,,admin
+T01,dup,0,kẹt xe,admin
+T02,diff,0,xe rời đi,admin
+T03,diff,0,xe đạp rời khung,admin
+T04,diff,0,xe đạp biến mất,admin
+T05,diff,0,,admin
+T06,diff,0,,admin
+T07,dup,1,,admin
+T08,diff,0,,admin
+T09,diff,0,xe đạp mới,admin
+T10,dup,0,,admin
+T11,dup,1,,admin
+T12,diff,1,,admin
+T13,diff,0,,admin
+T14,diff,0,xe đạp biến mất,admin
+T15,dup,1,,admin
+T16,diff,0,,admin
+T17,diff,1,,admin
+T18,dup,0,,admin
+T19,dup,1,,admin
+T20,dup,1,,admin
+T21,diff,0,2 xe rời khung,admin
+T22,diff,0,xe đạp biến mất,admin
+T23,dup,1,,admin
+T24,dup,0,kẹt xe,admin
+T25,dup,1,,admin
+T26,dup,0,,admin
+T27,diff,1,,admin
+T28,diff,0,,admin
+T29,dup,1,,admin
+T30,diff,0,,admin
+T31,diff,0,,admin
+T32,diff,0,,admin
+T33,diff,0,,admin
+T34,dup,1,,admin
+T35,dup,0,,admin
+T36,dup,1,,admin
+T37,dup,1,,admin
+T38,diff,0,,admin
+T39,dup,1,,admin
+T40,diff,1,,admin
+T41,diff,0,,admin
+T42,diff,0,,admin
+T43,diff,0,,admin
+T44,diff,0,xe đạp biến mất,admin
+T45,diff,0,người đi bộ mới,admin
+T46,diff,1,,admin
+T47,diff,0,,admin
+T48,dup,1,,admin
+T49,diff,0,xe đạp mới,admin
+T50,diff,0,,admin
+T51,diff,0,,admin
+T52,diff,0,người đi bộ mới,admin
+T53,dup,1,,admin
+T54,dup,1,,admin
+T55,diff,0,người đi bộ mới,admin
+T56,dup,1,,admin
+T57,diff,0,,admin
+T58,diff,0,,admin
+T59,diff,0,,admin

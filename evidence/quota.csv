@@ -1,0 +1,13 @@
+cell_id,target
+sunny__day,2
+sunny__dusk_dawn,2
+sunny__night,2
+cloudy__day,2
+cloudy__dusk_dawn,1
+cloudy__night,1
+rain__day,2
+rain__dusk_dawn,1
+rain__night,2
+fog__day,1
+fog__dusk_dawn,1
+fog__night,1

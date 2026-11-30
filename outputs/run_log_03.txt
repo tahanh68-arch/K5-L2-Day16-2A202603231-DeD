@@ -1,0 +1,181 @@
+Điểm làm việc (precision>=0.8):
+   md5 (hash tệp) {'method': 'md5 (hash tệp)', 'threshold': 'md5 bằng nhau', 'tp': 0, 'fp': 0, 'fn': 22, 'precision': 1.0, 'recall': 0.0, 'f1': 0.0}
+   pHash Hamming {'method': 'pHash Hamming', 'threshold': 0, 'tp': 4, 'fp': 0, 'fn': 18, 'precision': 1.0, 'recall': 0.182, 'f1': 0.308}
+   dHash Hamming {'method': 'dHash Hamming', 'threshold': 0, 'tp': 4, 'fp': 1, 'fn': 18, 'precision': 0.8, 'recall': 0.182, 'f1': 0.296}
+   Embedding YOLO cos {'method': 'Embedding YOLO cos', 'threshold': 0.9989, 'tp': 6, 'fp': 1, 'fn': 16, 'precision': 0.857, 'recall': 0.273, 'f1': 0.414}
+   Embedding ResNet18 cos {'method': 'Embedding ResNet18 cos', 'threshold': 0.9713, 'tp': 13, 'fp': 3, 'fn': 9, 'precision': 0.812, 'recall': 0.591, 'f1': 0.684}
+Tầng: [{'bin': '0-2', 'n_pairs': 6372, 'n_reviewed': 10, 'n_dup': 7, 'dup_rate': 0.7}, {'bin': '3-5', 'n_pairs': 2608, 'n_reviewed': 10, 'n_dup': 5, 'dup_rate': 0.5}, {'bin': '6-9', 'n_pairs': 1967, 'n_reviewed': 10, 'n_dup': 3, 'dup_rate': 0.3}, {'bin': '10-14', 'n_pairs': 3032, 'n_reviewed': 10, 'n_dup': 6, 'dup_rate': 0.6}, {'bin': '15-20', 'n_pairs': 2783, 'n_reviewed': 10, 'n_dup': 1, 'dup_rate': 0.1}, {'bin': '21-64', 'n_pairs': 2024, 'n_reviewed': 10, 'n_dup': 0, 'dup_rate': 0.0}] -> ước lượng 8452 / 741 cặp (cửa sổ 1–30 khung) là trùng
+{
+ "n_images": 749,
+ "n_unique_md5": 749,
+ "n_sequences": 8,
+ "n_cameras": 1,
+ "n_moments": 749,
+ "phash_threshold": 0,
+ "n_after_dedup": 447,
+ "emb_threshold": 0.9713,
+ "n_after_dedup_aggressive": 174,
+ "n_after_dedup_stratified_estimate": 300,
+ "aggressive_view_occlusion": [
+  [
+   86,
+   19,
+   0
+  ],
+  [
+   11,
+   11,
+   0
+  ],
+  [
+   0,
+   0,
+   9
+  ],
+  [
+   38,
+   0,
+   0
+  ]
+ ],
+ "aggressive_view_density": [
+  [
+   43,
+   56,
+   6
+  ],
+  [
+   0,
+   22,
+   0
+  ],
+  [
+   0,
+   5,
+   4
+  ],
+  [
+   0,
+   1,
+   37
+  ]
+ ],
+ "n_moments_after": 447,
+ "n_indep_scene_estimate_5s": 17,
+ "n_clusters_multi": 75,
+ "largest_cluster": {
+  "id": "2011_09_26_drive_0060_image_02_012",
+  "size": 40
+ },
+ "reviewed_pairs": 60,
+ "reviewed_dup": 22,
+ "borderline": 19,
+ "est_dup_consecutive_pairs": 8452,
+ "n_consecutive_pairs": 18786,
+ "operating_points": {
+  "md5 (hash tệp)": {
+   "method": "md5 (hash tệp)",
+   "threshold": "md5 bằng nhau",
+   "tp": 0,
+   "fp": 0,
+   "fn": 22,
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "pHash Hamming": {
+   "method": "pHash Hamming",
+   "threshold": 0,
+   "tp": 4,
+   "fp": 0,
+   "fn": 18,
+   "precision": 1.0,
+   "recall": 0.182,
+   "f1": 0.308
+  },
+  "dHash Hamming": {
+   "method": "dHash Hamming",
+   "threshold": 0,
+   "tp": 4,
+   "fp": 1,
+   "fn": 18,
+   "precision": 0.8,
+   "recall": 0.182,
+   "f1": 0.296
+  },
+  "Embedding YOLO cos": {
+   "method": "Embedding YOLO cos",
+   "threshold": 0.9989,
+   "tp": 6,
+   "fp": 1,
+   "fn": 16,
+   "precision": 0.857,
+   "recall": 0.273,
+   "f1": 0.414
+  },
+  "Embedding ResNet18 cos": {
+   "method": "Embedding ResNet18 cos",
+   "threshold": 0.9713,
+   "tp": 13,
+   "fp": 3,
+   "fn": 9,
+   "precision": 0.812,
+   "recall": 0.591,
+   "f1": 0.684
+  }
+ },
+ "per_camera_before_after": {
+  "image_02": [
+   749,
+   447
+  ]
+ },
+ "metadata_conditions": [
+  [
+   "sunny",
+   "day"
+  ]
+ ],
+ "brightness_range": [
+  81.8,
+  133.5
+ ],
+ "min_per_cell": 30,
+ "examples": {
+  "true_dup": [
+   "R08",
+   "R16",
+   "R33"
+  ],
+  "false_merge": [
+   "R10",
+   "R52",
+   "R57"
+  ],
+  "missed": [
+   "R22",
+   "R00",
+   "R53"
+  ]
+ }
+}
+W×P ['day', 'dusk_dawn', 'night']
+   sunny [749, 0, 0] -> [447, 0, 0]
+   cloudy [0, 0, 0] -> [0, 0, 0]
+   rain [0, 0, 0] -> [0, 0, 0]
+   fog [0, 0, 0] -> [0, 0, 0]
+View×Occ ['thấp (<5%)', 'vừa (5–25%)', 'cao (≥25%)']
+   city [354, 45, 0] -> [234, 45, 0]
+   residential [39, 47, 0] -> [28, 41, 0]
+   road [0, 1, 77] -> [0, 1, 39]
+   campus [184, 2, 0] -> [58, 1, 0]
+View×Dens ['thưa (0–3)', 'vừa (4–9)', 'đông (≥10)']
+   city [181, 204, 14] -> [120, 145, 14]
+   residential [7, 72, 7] -> [6, 56, 7]
+   road [0, 41, 37] -> [0, 17, 23]
+   campus [0, 3, 183] -> [0, 0, 59]
+View×Person ['có người', 'không người']
+   city [155, 244] -> [120, 159]
+   residential [76, 10] -> [61, 8]
+   road [9, 69] -> [3, 37]
+   campus [186, 0] -> [59, 0]

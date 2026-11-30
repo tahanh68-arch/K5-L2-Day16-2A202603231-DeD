@@ -1,0 +1,61 @@
+review_id,label,borderline,note
+T00,diff,0,
+T01,dup,0,kẹt xe
+T02,diff,0,xe rời đi
+T03,diff,0,xe đạp rời khung
+T04,diff,0,xe đạp biến mất
+T05,diff,0,
+T06,diff,0,
+T07,dup,1,
+T08,diff,0,
+T09,diff,0,xe đạp mới
+T10,dup,0,
+T11,dup,1,
+T12,diff,1,
+T13,diff,0,
+T14,diff,0,xe đạp biến mất
+T15,dup,1,
+T16,diff,0,
+T17,diff,1,
+T18,dup,0,
+T19,dup,1,
+T20,dup,1,
+T21,diff,0,2 xe rời khung
+T22,diff,0,xe đạp biến mất
+T23,dup,1,
+T24,dup,0,kẹt xe
+T25,dup,1,
+T26,dup,0,
+T27,diff,1,
+T28,diff,0,
+T29,dup,1,
+T30,diff,0,
+T31,diff,0,
+T32,diff,0,
+T33,diff,0,
+T34,dup,1,
+T35,dup,0,
+T36,dup,1,
+T37,dup,1,
+T38,diff,0,
+T39,dup,1,
+T40,diff,1,
+T41,diff,0,
+T42,diff,0,
+T43,diff,0,
+T44,diff,0,xe đạp biến mất
+T45,diff,0,người đi bộ mới
+T46,diff,1,
+T47,diff,0,
+T48,dup,1,
+T49,diff,0,xe đạp mới
+T50,diff,0,
+T51,diff,0,
+T52,diff,0,người đi bộ mới
+T53,dup,1,
+T54,dup,1,
+T55,diff,0,người đi bộ mới
+T56,dup,1,
+T57,diff,0,
+T58,diff,0,
+T59,diff,0,

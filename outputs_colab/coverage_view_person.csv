@@ -1,0 +1,9 @@
+row,col,before,after,after_minus_target
+city,có người,155,120,90
+city,không người,244,159,129
+residential,có người,76,61,31
+residential,không người,10,8,-22
+road,có người,9,3,-27
+road,không người,69,37,7
+campus,có người,186,59,29
+campus,không người,0,0,-30

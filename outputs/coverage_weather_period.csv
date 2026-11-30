@@ -1,0 +1,13 @@
+row,col,before,after,after_minus_target
+sunny,day,749,447,417
+sunny,dusk_dawn,0,0,-30
+sunny,night,0,0,-30
+cloudy,day,0,0,-30
+cloudy,dusk_dawn,0,0,-30
+cloudy,night,0,0,-30
+rain,day,0,0,-30
+rain,dusk_dawn,0,0,-30
+rain,night,0,0,-30
+fog,day,0,0,-30
+fog,dusk_dawn,0,0,-30
+fog,night,0,0,-30

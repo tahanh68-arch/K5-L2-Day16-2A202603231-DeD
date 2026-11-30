@@ -1,0 +1,151 @@
+method,threshold,tp,fp,fn,precision,recall,f1
+md5 (hash tệp),md5 bằng nhau,0,0,22,1.0,0.0,0.0
+pHash Hamming,0,4,0,18,1.0,0.182,0.308
+pHash Hamming,2,7,3,15,0.7,0.318,0.438
+pHash Hamming,4,12,8,10,0.6,0.545,0.571
+pHash Hamming,6,15,12,7,0.556,0.682,0.612
+pHash Hamming,8,15,15,7,0.5,0.682,0.577
+pHash Hamming,10,17,16,5,0.515,0.773,0.618
+pHash Hamming,12,19,17,3,0.528,0.864,0.655
+pHash Hamming,14,21,19,1,0.525,0.955,0.677
+pHash Hamming,16,22,24,0,0.478,1.0,0.647
+pHash Hamming,18,22,27,0,0.449,1.0,0.62
+pHash Hamming,20,22,28,0,0.44,1.0,0.611
+pHash Hamming,22,22,33,0,0.4,1.0,0.571
+pHash Hamming,24,22,35,0,0.386,1.0,0.557
+pHash Hamming,26,22,37,0,0.373,1.0,0.543
+pHash Hamming,28,22,38,0,0.367,1.0,0.537
+dHash Hamming,0,4,1,18,0.8,0.182,0.296
+dHash Hamming,1,5,3,17,0.625,0.227,0.333
+dHash Hamming,2,6,4,16,0.6,0.273,0.375
+dHash Hamming,3,6,6,16,0.5,0.273,0.353
+dHash Hamming,4,8,11,14,0.421,0.364,0.39
+dHash Hamming,5,14,13,8,0.519,0.636,0.571
+dHash Hamming,6,17,14,5,0.548,0.773,0.642
+dHash Hamming,7,19,16,3,0.543,0.864,0.667
+dHash Hamming,8,20,16,2,0.556,0.909,0.69
+dHash Hamming,9,21,19,1,0.525,0.955,0.677
+dHash Hamming,11,21,20,1,0.512,0.955,0.667
+dHash Hamming,14,22,21,0,0.512,1.0,0.677
+dHash Hamming,15,22,22,0,0.5,1.0,0.667
+dHash Hamming,16,22,23,0,0.489,1.0,0.657
+dHash Hamming,17,22,24,0,0.478,1.0,0.647
+dHash Hamming,18,22,25,0,0.468,1.0,0.638
+dHash Hamming,19,22,28,0,0.44,1.0,0.611
+dHash Hamming,20,22,29,0,0.431,1.0,0.603
+dHash Hamming,21,22,32,0,0.407,1.0,0.579
+dHash Hamming,23,22,36,0,0.379,1.0,0.55
+dHash Hamming,24,22,37,0,0.373,1.0,0.543
+dHash Hamming,25,22,38,0,0.367,1.0,0.537
+Embedding YOLO cos,0.8061,22,38,0,0.367,1.0,0.537
+Embedding YOLO cos,0.9614,22,37,0,0.373,1.0,0.543
+Embedding YOLO cos,0.9697,22,36,0,0.379,1.0,0.55
+Embedding YOLO cos,0.9735,22,35,0,0.386,1.0,0.557
+Embedding YOLO cos,0.9788,22,34,0,0.393,1.0,0.564
+Embedding YOLO cos,0.9793,22,33,0,0.4,1.0,0.571
+Embedding YOLO cos,0.9802,22,32,0,0.407,1.0,0.579
+Embedding YOLO cos,0.9803,22,31,0,0.415,1.0,0.587
+Embedding YOLO cos,0.9805,22,30,0,0.423,1.0,0.595
+Embedding YOLO cos,0.9812,22,29,0,0.431,1.0,0.603
+Embedding YOLO cos,0.9823,21,29,1,0.42,0.955,0.583
+Embedding YOLO cos,0.9827,21,28,1,0.429,0.955,0.592
+Embedding YOLO cos,0.983,21,27,1,0.438,0.955,0.6
+Embedding YOLO cos,0.9841,20,27,2,0.426,0.909,0.58
+Embedding YOLO cos,0.9845,20,26,2,0.435,0.909,0.588
+Embedding YOLO cos,0.9858,20,25,2,0.444,0.909,0.597
+Embedding YOLO cos,0.9866,19,25,3,0.432,0.864,0.576
+Embedding YOLO cos,0.9872,19,24,3,0.442,0.864,0.585
+Embedding YOLO cos,0.9889,18,24,4,0.429,0.818,0.562
+Embedding YOLO cos,0.989,18,23,4,0.439,0.818,0.571
+Embedding YOLO cos,0.9891,17,22,5,0.436,0.773,0.557
+Embedding YOLO cos,0.9897,17,21,5,0.447,0.773,0.567
+Embedding YOLO cos,0.9898,16,21,6,0.432,0.727,0.542
+Embedding YOLO cos,0.9899,15,21,7,0.417,0.682,0.517
+Embedding YOLO cos,0.9909,14,21,8,0.4,0.636,0.491
+Embedding YOLO cos,0.9911,14,20,8,0.412,0.636,0.5
+Embedding YOLO cos,0.9917,13,20,9,0.394,0.591,0.473
+Embedding YOLO cos,0.9918,13,19,9,0.406,0.591,0.481
+Embedding YOLO cos,0.9922,12,18,10,0.4,0.545,0.462
+Embedding YOLO cos,0.9926,12,17,10,0.414,0.545,0.471
+Embedding YOLO cos,0.9927,11,17,11,0.393,0.5,0.44
+Embedding YOLO cos,0.9942,11,16,11,0.407,0.5,0.449
+Embedding YOLO cos,0.9947,11,15,11,0.423,0.5,0.458
+Embedding YOLO cos,0.9948,10,15,12,0.4,0.455,0.426
+Embedding YOLO cos,0.9951,10,14,12,0.417,0.455,0.435
+Embedding YOLO cos,0.9952,10,13,12,0.435,0.455,0.444
+Embedding YOLO cos,0.9953,10,12,12,0.455,0.455,0.455
+Embedding YOLO cos,0.9956,9,12,13,0.429,0.409,0.419
+Embedding YOLO cos,0.9965,9,11,13,0.45,0.409,0.429
+Embedding YOLO cos,0.9967,7,10,15,0.412,0.318,0.359
+Embedding YOLO cos,0.9968,6,9,16,0.4,0.273,0.324
+Embedding YOLO cos,0.9969,6,8,16,0.429,0.273,0.333
+Embedding YOLO cos,0.9972,6,7,16,0.462,0.273,0.343
+Embedding YOLO cos,0.9973,6,6,16,0.5,0.273,0.353
+Embedding YOLO cos,0.9976,6,5,16,0.545,0.273,0.364
+Embedding YOLO cos,0.9978,6,4,16,0.6,0.273,0.375
+Embedding YOLO cos,0.9979,6,3,16,0.667,0.273,0.387
+Embedding YOLO cos,0.9984,6,2,16,0.75,0.273,0.4
+Embedding YOLO cos,0.9989,6,1,16,0.857,0.273,0.414
+Embedding YOLO cos,0.999,5,1,17,0.833,0.227,0.357
+Embedding YOLO cos,0.9992,4,0,18,1.0,0.182,0.308
+Embedding YOLO cos,0.9993,3,0,19,1.0,0.136,0.24
+Embedding YOLO cos,0.9994,2,0,20,1.0,0.091,0.167
+Embedding YOLO cos,0.9996,1,0,21,1.0,0.045,0.087
+Embedding ResNet18 cos,0.8815,22,38,0,0.367,1.0,0.537
+Embedding ResNet18 cos,0.8923,22,37,0,0.373,1.0,0.543
+Embedding ResNet18 cos,0.8979,22,35,0,0.386,1.0,0.557
+Embedding ResNet18 cos,0.9004,22,34,0,0.393,1.0,0.564
+Embedding ResNet18 cos,0.9183,22,33,0,0.4,1.0,0.571
+Embedding ResNet18 cos,0.9202,22,32,0,0.407,1.0,0.579
+Embedding ResNet18 cos,0.9253,22,31,0,0.415,1.0,0.587
+Embedding ResNet18 cos,0.9256,22,30,0,0.423,1.0,0.595
+Embedding ResNet18 cos,0.9263,22,29,0,0.431,1.0,0.603
+Embedding ResNet18 cos,0.9267,22,28,0,0.44,1.0,0.611
+Embedding ResNet18 cos,0.9272,22,27,0,0.449,1.0,0.62
+Embedding ResNet18 cos,0.9277,22,26,0,0.458,1.0,0.629
+Embedding ResNet18 cos,0.9288,22,25,0,0.468,1.0,0.638
+Embedding ResNet18 cos,0.9289,22,24,0,0.478,1.0,0.647
+Embedding ResNet18 cos,0.9327,22,23,0,0.489,1.0,0.657
+Embedding ResNet18 cos,0.9336,22,22,0,0.5,1.0,0.667
+Embedding ResNet18 cos,0.9373,22,21,0,0.512,1.0,0.677
+Embedding ResNet18 cos,0.9386,22,20,0,0.524,1.0,0.688
+Embedding ResNet18 cos,0.9392,21,20,1,0.512,0.955,0.667
+Embedding ResNet18 cos,0.9394,21,19,1,0.525,0.955,0.677
+Embedding ResNet18 cos,0.9421,21,18,1,0.538,0.955,0.689
+Embedding ResNet18 cos,0.9433,20,18,2,0.526,0.909,0.667
+Embedding ResNet18 cos,0.9434,20,17,2,0.541,0.909,0.678
+Embedding ResNet18 cos,0.944,19,17,3,0.528,0.864,0.655
+Embedding ResNet18 cos,0.9444,18,17,4,0.514,0.818,0.632
+Embedding ResNet18 cos,0.9451,18,16,4,0.529,0.818,0.643
+Embedding ResNet18 cos,0.9456,18,15,4,0.545,0.818,0.655
+Embedding ResNet18 cos,0.9467,17,15,5,0.531,0.773,0.63
+Embedding ResNet18 cos,0.9471,17,14,5,0.548,0.773,0.642
+Embedding ResNet18 cos,0.9489,17,13,5,0.567,0.773,0.654
+Embedding ResNet18 cos,0.9502,17,12,5,0.586,0.773,0.667
+Embedding ResNet18 cos,0.951,17,11,5,0.607,0.773,0.68
+Embedding ResNet18 cos,0.9527,17,10,5,0.63,0.773,0.694
+Embedding ResNet18 cos,0.9545,16,10,6,0.615,0.727,0.667
+Embedding ResNet18 cos,0.9563,16,9,6,0.64,0.727,0.681
+Embedding ResNet18 cos,0.9571,16,8,6,0.667,0.727,0.696
+Embedding ResNet18 cos,0.9585,15,8,7,0.652,0.682,0.667
+Embedding ResNet18 cos,0.9586,14,7,8,0.667,0.636,0.651
+Embedding ResNet18 cos,0.9605,14,6,8,0.7,0.636,0.667
+Embedding ResNet18 cos,0.9663,14,5,8,0.737,0.636,0.683
+Embedding ResNet18 cos,0.9677,14,4,8,0.778,0.636,0.7
+Embedding ResNet18 cos,0.9693,13,4,9,0.765,0.591,0.667
+Embedding ResNet18 cos,0.9713,13,3,9,0.812,0.591,0.684
+Embedding ResNet18 cos,0.9715,12,3,10,0.8,0.545,0.649
+Embedding ResNet18 cos,0.974,11,3,11,0.786,0.5,0.611
+Embedding ResNet18 cos,0.9768,10,3,12,0.769,0.455,0.571
+Embedding ResNet18 cos,0.9814,9,3,13,0.75,0.409,0.529
+Embedding ResNet18 cos,0.9822,8,3,14,0.727,0.364,0.485
+Embedding ResNet18 cos,0.9824,7,3,15,0.7,0.318,0.438
+Embedding ResNet18 cos,0.9884,6,3,16,0.667,0.273,0.387
+Embedding ResNet18 cos,0.9896,5,3,17,0.625,0.227,0.333
+Embedding ResNet18 cos,0.9913,4,3,18,0.571,0.182,0.276
+Embedding ResNet18 cos,0.9921,3,3,19,0.5,0.136,0.214
+Embedding ResNet18 cos,0.994,3,2,19,0.6,0.136,0.222
+Embedding ResNet18 cos,0.9943,2,2,20,0.5,0.091,0.154
+Embedding ResNet18 cos,0.9979,2,1,20,0.667,0.091,0.16
+Embedding ResNet18 cos,0.9986,1,1,21,0.5,0.045,0.083
+Embedding ResNet18 cos,0.999,0,1,22,0.0,0.0,0.0

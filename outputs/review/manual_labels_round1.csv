@@ -1,0 +1,61 @@
+review_id,label,borderline,note
+R00,dup,1,xe đối diện tiến lại chậm
+R01,dup,0,
+R02,dup,1,kẹt xe; ego nhích
+R03,diff,0,
+R04,dup,0,
+R05,diff,0,xe khác cắt ngang
+R06,diff,0,xe rời đi; người đi bộ di chuyển nhiều
+R07,diff,0,
+R08,dup,0,
+R09,diff,0,
+R10,diff,0,xe đạp biến mất
+R11,dup,0,
+R12,dup,1,ego chạy chậm; bố cục giữ nguyên
+R13,diff,0,xe đạp mới
+R14,diff,0,xe rời khỏi khung
+R15,dup,1,
+R16,dup,0,
+R17,diff,1,
+R18,diff,0,
+R19,diff,0,
+R20,diff,0,
+R21,dup,1,kẹt xe; ego nhích
+R22,dup,1,
+R23,dup,1,
+R24,diff,0,xe rời khỏi khung
+R25,diff,0,người đi bộ mới
+R26,diff,0,
+R27,diff,1,
+R28,diff,0,
+R29,diff,1,
+R30,dup,1,
+R31,dup,1,
+R32,diff,0,
+R33,dup,1,
+R34,diff,0,
+R35,dup,0,
+R36,diff,0,
+R37,dup,1,
+R38,diff,0,
+R39,diff,0,
+R40,diff,0,
+R41,diff,0,xe đạp mới
+R42,diff,0,
+R43,dup,1,
+R44,diff,0,
+R45,dup,0,
+R46,dup,0,
+R47,diff,0,
+R48,diff,0,
+R49,diff,0,
+R50,diff,0,
+R51,diff,0,xe đạp rời khỏi khung
+R52,diff,1,
+R53,dup,1,kẹt xe; ego nhích
+R54,dup,1,
+R55,diff,0,
+R56,diff,0,
+R57,diff,0,xe đạp + ô tô di chuyển
+R58,diff,1,
+R59,diff,0,

@@ -1,0 +1,13 @@
+weather,time,target_scenes,n_scenes,gap_scenes,n_images,n_images_after_dedup
+sunny,day,2,8,0,749,447
+sunny,dusk_dawn,2,0,2,0,0
+sunny,night,2,0,2,0,0
+cloudy,day,2,0,2,0,0
+cloudy,dusk_dawn,1,0,1,0,0
+cloudy,night,1,0,1,0,0
+rain,day,2,0,2,0,0
+rain,dusk_dawn,1,0,1,0,0
+rain,night,2,0,2,0,0
+fog,day,1,0,1,0,0
+fog,dusk_dawn,1,0,1,0,0
+fog,night,1,0,1,0,0

@@ -1,0 +1,13 @@
+row,col,before,after,after_minus_target
+city,thưa (0–3),181,120,90
+city,vừa (4–9),204,145,115
+city,đông (≥10),14,14,-16
+residential,thưa (0–3),7,6,-24
+residential,vừa (4–9),72,56,26
+residential,đông (≥10),7,7,-23
+road,thưa (0–3),0,0,-30
+road,vừa (4–9),41,17,-13
+road,đông (≥10),37,23,-7
+campus,thưa (0–3),0,0,-30
+campus,vừa (4–9),3,0,-30
+campus,đông (≥10),183,59,29

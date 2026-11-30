@@ -1,0 +1,61 @@
+review_id,label,borderline,note,reviewed_by
+R00,dup,1,xe đối diện tiến lại chậm,admin
+R01,dup,0,,admin
+R02,dup,1,kẹt xe; ego nhích,admin
+R03,diff,0,,admin
+R04,dup,0,,admin
+R05,diff,0,xe khác cắt ngang,admin
+R06,diff,0,xe rời đi; người đi bộ di chuyển nhiều,admin
+R07,diff,0,,admin
+R08,dup,0,,admin
+R09,diff,0,,admin
+R10,diff,0,xe đạp biến mất,admin
+R11,dup,0,,admin
+R12,dup,1,ego chạy chậm; bố cục giữ nguyên,admin
+R13,diff,0,xe đạp mới,admin
+R14,diff,0,xe rời khỏi khung,admin
+R15,dup,1,,admin
+R16,dup,0,,admin
+R17,diff,1,,admin
+R18,diff,0,,admin
+R19,diff,0,,admin
+R20,diff,0,,admin
+R21,dup,1,kẹt xe; ego nhích,admin
+R22,dup,1,,admin
+R23,dup,1,,admin
+R24,diff,0,xe rời khỏi khung,admin
+R25,diff,0,người đi bộ mới,admin
+R26,diff,0,,admin
+R27,diff,1,,admin
+R28,diff,0,,admin
+R29,diff,1,,admin
+R30,dup,1,,admin
+R31,dup,1,,admin
+R32,diff,0,,admin
+R33,dup,1,,admin
+R34,diff,0,,admin
+R35,dup,0,,admin
+R36,diff,0,,admin
+R37,dup,1,,admin
+R38,diff,0,,admin
+R39,diff,0,,admin
+R40,diff,0,,admin
+R41,diff,0,xe đạp mới,admin
+R42,diff,0,,admin
+R43,dup,1,,admin
+R44,diff,0,,admin
+R45,dup,0,,admin
+R46,dup,0,,admin
+R47,diff,0,,admin
+R48,diff,0,,admin
+R49,diff,0,,admin
+R50,diff,0,,admin
+R51,diff,0,xe đạp rời khỏi khung,admin
+R52,diff,1,,admin
+R53,dup,1,kẹt xe; ego nhích,admin
+R54,dup,1,,admin
+R55,diff,0,,admin
+R56,diff,0,,admin
+R57,diff,0,xe đạp + ô tô di chuyển,admin
+R58,diff,1,,admin
+R59,diff,0,,admin

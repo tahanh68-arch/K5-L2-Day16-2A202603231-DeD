@@ -1,0 +1,13 @@
+weather,time,target_scenes
+sunny,day,2
+sunny,dusk_dawn,2
+sunny,night,2
+cloudy,day,2
+cloudy,dusk_dawn,1
+cloudy,night,1
+rain,day,2
+rain,dusk_dawn,1
+rain,night,2
+fog,day,1
+fog,dusk_dawn,1
+fog,night,1
